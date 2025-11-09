@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upendro Shop - উপেন্দ্র শপ</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts (Hind Siliguri) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Upendro Logo">
+            </a>
+            <div class="search-bar">
+                <input type="text" placeholder="এখানে সার্চ করুন...">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="header-actions">
+                <a href="#" class="action-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>লগইন/রেজিস্টার</span>
+                </a>
+                <a href="#" class="action-item">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>কার্ড (০)</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Navigation -->
+   <nav class="category-nav">
+        <div class="container">
+            <a href="index.html" class="category-item"><div class="icon-bg"><i class="fa-solid fa-house"></i></div><span>হোম</span></a>
+            <a href="#" class="category-item"><div class="icon-bg"><i class="fa-solid fa-box-open"></i></div><span>সকল পণ্য</span></a>
+            <a href="#" class="category-item"><div class="icon-bg"><i class="fa-solid fa-store"></i></div><span>মুদিখানা</span></a>
+            <a href="#" class="category-item"><div class="icon-bg"><i class="fa-solid fa-drumstick-bite"></i></div><span>মাংস বাজার</span></a>
+            <a href="#" class="category-item"><div class="icon-bg"><i class="fa-solid fa-leaf"></i></div><span>উপেন্দ্র শপ</span></a>
+        </div>
+    </nav>
+        <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Slider Section -->
+        <section class="hero-slider">
+            <div class="slide active" style="background-image: url('https://via.placeholder.com/400x250/FFEBCD/808080?text=Groceries');">
+                <h2>আজ রান্নায় কী হবে?</h2>
+                <p>সব উপকরণ তো এখানে!</p>
+            </div>
+            <div class="slide" style="background-image: url('https://via.placeholder.com/400x250/FFC0CB/808080?text=Meat');">
+                <h2>তাজা মুরগি ও গরুর মাংস</h2>
+                <p>গুণে ও স্বাদে সেরা</p>
+            </div>
+            <div class="slide" style="background-image: url('https://via.placeholder.com/400x250/ADD8E6/808080?text=Honey');">
+                <h2>প্রকৃতির উপহার</h2>
+                <p>আপনার পরিবারের জন্য!</p>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section class="offers-section">
+            <h2 class="section-title">অফার সমূহ</h2>
+            <div class="offer-cards">
+                <div class="offer-card">
+                    <img src="https://via.placeholder.com/150x80?text=Offer+1" alt="Offer 1">
+                    <div>
+                        <h3>১ হাজার টাকার পন্য কিনলেই</h3>
+                        <p>ডেলিভারি একদম ফ্রি</p>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <img src="https://via.placeholder.com/150x80?text=Offer+2" alt="Offer 2">
+                    <div>
+                        <h3>৫ কেজি+ কিনলে</h3>
+                        <p>১০০ টাকা কম</p>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <img src="https://via.placeholder.com/150x80?text=Offer+3" alt="Offer 3">
+                    <div>
+                        <h3>রাধুনী মসলা</h3>
+                        <p>অর্ডার করলেই পাচ্ছেন ২০% ছাড়</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <h2 class="section-title">আপনার পণ্য সমূহ</h2>
+            <div class="product-grid">
+                <!-- Single Product Card (Repeat this block for each product) -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name">
+                    </div>
+                    <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3>
+                    <p class="product-price">৮৯০.০০ টাকা</p>
+                    <div class="product-actions">
+                        <button class="btn btn-outline">কার্ডে যুক্ত করুন</button>
+                        <button class="btn btn-primary">অর্ডার করুন</button>
+                    </div>
+                </div>
+                <!-- Repeat product card 11 more times to make a 4x3 grid -->
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+                <div class="product-card"> <div class="product-image"><img src="https://via.placeholder.com/200x200?text=Product+Image" alt="Product Name"></div> <h3 class="product-name">বসুন্ধরা ৫ লিটার সয়াবিন তেল</h3> <p class="product-price">৮৯০.০০ টাকা</p> <div class="product-actions"><button class="btn btn-outline">কার্ডে যুক্ত করুন</button><button class="btn btn-primary">অর্ডার করুন</button></div> </div>
+            </div>
+            <div class="text-center">
+                <button class="btn btn-outline">আরো দেখুন</button>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-us">
+            <h2 class="section-title">কেন আমাদের থেকে নিবেন?</h2>
+            <div class="features-list">
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> ২৪/৭ কাস্টমার সাপোর্ট: যেকোনো প্রশ্ন বা সমস্যায় পাশে আছি সবসময়।</li>
+                    <li><i class="fa-solid fa-check"></i> নিরাপদ পেমেন্ট অপশন: বিকাশ, নগদ, কার্ড - সব মাধ্যমে নিরাপদ লেনদেন।</li>
+                    <li><i class="fa-solid fa-check"></i> সহজ অর্ডার সিস্টেম: ওয়েবসাইট বা ফোনে মাত্র কয়েক ক্লিকেই অর্ডার।</li>
+                    <li><i class="fa-solid fa-check"></i> ১০০% অরিজিনাল ব্র্যান্ড প্রোডাক্ট: কোনো নকল বা এক্সপায়ার্ড পণ্য নেই।</li>
+                    <li><i class="fa-solid fa-check"></i> তাজা ও নির্ভরযোগ্য পণ্য: প্রতিদিন সরাসরি বাজার থেকে সংগ্রহ করা হয়।</li>
+                </ul>
+                <ul>
+                    <li><i class="fa-solid fa-check"></i> যেকোনো জায়গায় নির্দিষ্ট সময়ের মধ্যেই পণ্য পৌঁছে যায়: দ্রুত ডেলিভারি।</li>
+                    <li><i class="fa-solid fa-check"></i> আমরা সবসময় মার্কেটের সেরা দামে পণ্য দিই: অতিরিক্ত চার্জ নেই।</li>
+                    <li><i class="fa-solid fa-check"></i> নিয়মিত গ্রাহকদের জন্য এক্সক্লুসিভ ডিল: বিশেষ অফার ও ডিসকাউন্ট।</li>
+                    <li><i class="fa-solid fa-check"></i> পণ্য পছন্দ না হলে সহজ রিটার্ন বা রিপ্লেসমেন্ট: গ্রাহক সন্তুষ্টি গ্যারান্টি।</li>
+                    <li><i class="fa-solid fa-check"></i> আমরা স্থানীয়দের পণ্যকে প্রাধান্য দিই: স্থানীয়দের প্রতি ভালোবাসা।</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Customer Review Section -->
+        <section class="reviews-section">
+            <h2 class="section-title">কাস্টমার রিভিউ সমূহ</h2>
+            <div class="review-cards">
+                <div class="review-card">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <p>"ওনারা কথা কাজে ঠিক আছে। প্রোডাক্টগুলো অনেক ভালো।"</p>
+                </div>
+                <div class="review-card">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <p>"অনেক দ্রুত ডেলিভারি দেয়। খুব ভালো সার্ভিস।"</p>
+                </div>
+                <div class="review-card">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <p>"প্রোডাক্টগুলো অনেক ভালো। অনেক দ্রুত ডেলিভারি দেয়।"</p>
+                </div>
+                 <div class="review-card">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <p>"প্যাকেজিং খুব সুন্দর ছিল এবং পণ্যগুলোও ফ্রেশ।"</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brands Section -->
+        <section class="brands-section">
+            <h2 class="section-title">সংযোগকৃত ব্র্যান্ড সমূহ</h2>
+            <div class="brand-logos">
+                <img src="https://via.placeholder.com/100x50?text=Brand+1" alt="Brand">
+                <img src="https://via.placeholder.com/100x50?text=Brand+2" alt="Brand">
+                <img src="https://via.placeholder.com/100x50?text=Brand+3" alt="Brand">
+                <img src="https://via.placeholder.com/100x50?text=Brand+4" alt="Brand">
+                <img src="https://via.placeholder.com/100x50?text=Brand+5" alt="Brand">
+                <img src="https://via.placeholder-jp.com/100x50.png?text=%E বসুন্ধরা" alt="Brand">
+                <img src="https://via.placeholder.com/100x50?text=Brand+7" alt="Brand">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4>যোগাযোগ ও ঠিকানা</h4>
+                <p><i class="fa-solid fa-phone"></i> +৮৮০ ১২৩৪ ৫৬৭৮৯</p>
+                <p><i class="fa-solid fa-location-dot"></i> উত্তরা সিটি কর্পোরেশন, টালি রোড, সবুজবাগ, ঢাকা, বাংলাদেশ।</p>
+            </div>
+            <div class="footer-col">
+                <h4>পেইজ সমূহ</h4>
+                <ul>
+                    <li><a href="#">Home Page</a></li>
+                    <li><a href="#">All Product</a></li>
+                    <li><a href="#">Grocery Store</a></li>
+                    <li><a href="#">Meat Store</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+            <h4>গ্রাহক সেবা</h4>
+            <ul>
+                <li><a href="#">প্রাইভেসি পলিসি</a></li>
+                <li><a href="#">রিফান্ড পলিসি</a></li>
+                <li><a href="#">শর্তাবলী</a></li>
+                <li><a href="#">FAQs</a></li>
+            </ul>
+        </div>
+            <div class="footer-col">
+                <h4>পেমেন্ট পার্টনার</h4>
+                <img src="https://via.placeholder.com/200x50?text=Payment+Logos" alt="Payment Methods">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>@ 2025 Upendro Shop - উপেন্দ্র শপ</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
