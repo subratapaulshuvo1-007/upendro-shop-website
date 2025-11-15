@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>লগইন - Organic Bazar</title>
+    
+    <!-- আপনার মূল CSS ফাইল -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- ফন্ট এবং আইকন লিঙ্ক -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+    
+    <div class="login-page-container">
+        <div class="login-form-wrapper">
+            <!-- বাম দিকের ছবি বা ব্র্যান্ডিং অংশ -->
+            <div class="login-branding-section">
+                <a href="index.html" class="login-logo">
+                    <img src="https://via.placeholder.com/150x50.png?text=Organic+Logo" alt="Organic Bazar Logo">
+                </a>
+                <h2>আমাদের সাথে যোগ দিন</h2>
+                <p>সেরা মানের অর্গানিক পণ্য কিনুন সহজেই।</p>
+            </div>
+
+            <!-- ডান দিকের লগইন ফর্ম -->
+            <div class="login-form-section">
+                <form action="#" method="POST">
+                    <h3>আপনার অ্যাকাউন্টে লগইন করুন</h3>
+                    
+                    <div class="form-group">
+                        <label for="email">ইমেইল</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="আপনার ইমেইল লিখুন" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">পাসওয়ার্ড</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="password" name="password" placeholder="আপনার পাসওয়ার্ড দিন" required>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">আমাকে মনে রাখুন</label>
+                        </div>
+                        <a href="#" class="forgot-password">পাসওয়ার্ড ভুলে গেছেন?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary login-btn">লগইন করুন</button>
+                    
+                    <div class="social-login-divider">
+                        <span>অথবা</span>
+                    </div>
+
+                    <button type="button" class="btn social-login-btn google-btn">
+                        <i class="fa-brands fa-google"></i> গুগল দিয়ে লগইন করুন
+                    </button>
+                    
+                    <p class="signup-link">
+                        আপনার কোনো অ্যাকাউন্ট নেই? <a href="#">এখানে রেজিস্টার করুন</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

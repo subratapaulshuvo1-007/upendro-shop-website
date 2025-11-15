@@ -9,7 +9,7 @@
     --border-color: #dddddd;
     --font-family: 'Hind Siliguri', sans-serif;
 }
-
+/* --- Nav ---*/
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: var(--font-family); background-color: var(--background-color); color: var(--text-color); }
 .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
@@ -376,4 +376,16 @@ footer {
     text-align: center;
     padding: 15px 0;
     border-top: 1px solid rgba(255,255,255,0.2);
+}
+/* --- Responsive Styles --- */
+@media (max-width: 992px) {
+    .shop-page-layout { grid-template-columns: 1fr; }
+    .shop-sidebar { margin-bottom: 30px; }
+    .shop-product-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 768px) {
+    .header-actions span { display: none; }
+    .category-nav { display: none; }
+    .shop-header { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .shop-product-grid { grid-template-columns: repeat(2, 1fr); }
 }
