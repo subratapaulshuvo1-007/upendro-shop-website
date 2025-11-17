@@ -273,13 +273,15 @@ header {
 /* --- Why Choose Us Section --- */
 .why-choose-us {
     background-color: var(--card-bg-color);
-    padding: 40px;
+    padding: 40px 60px; 
     margin: 40px 0;
     border-radius: 10px;
+    border: 1px solid var(--border-color);
 }
 .features-list {
     display: flex;
     justify-content: space-between;
+    padding-left: 50px; 
 }
 .features-list ul {
     list-style: none;
